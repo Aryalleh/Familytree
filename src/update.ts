@@ -1,3 +1,6 @@
+// SPDX-License-Identifier: PolyForm-Noncommercial-1.0.0
+// Copyright (c) 2026 Aryalleh (https://github.com/Aryalleh)
+// Required Notice: keep this header in all copies. Noncommercial use only; see LICENSE and NOTICE. [id: f0254169-6ce8-4513-a107-c2e8b90a64d3]
 // Updates: tell the admin when a newer version is published on GitHub, and update an install
 // made with the "Deploy to Cloudflare" button from inside the app. Such an install lives in its
 // own GitHub repository that Workers Builds deploys on every push, so updating means committing

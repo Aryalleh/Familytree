@@ -1,3 +1,6 @@
+// SPDX-License-Identifier: PolyForm-Noncommercial-1.0.0
+// Copyright (c) 2026 Aryalleh (https://github.com/Aryalleh)
+// Required Notice: keep this header in all copies. Noncommercial use only; see LICENSE and NOTICE. [id: f0254169-6ce8-4513-a107-c2e8b90a64d3]
 // Version control for people and marriages: every change bumps `version` and is written to
 // `history` with the full record after it. Edits name the version they started from; if the
 // record moved on since, the change is merged field by field and only overlapping fields that

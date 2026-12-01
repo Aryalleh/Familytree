@@ -1,3 +1,6 @@
+// SPDX-License-Identifier: PolyForm-Noncommercial-1.0.0
+// Copyright (c) 2026 Aryalleh (https://github.com/Aryalleh)
+// Required Notice: keep this header in all copies. Noncommercial use only; see LICENSE and NOTICE. [id: f0254169-6ce8-4513-a107-c2e8b90a64d3]
 // Generation numbers (نسل) shared by the Worker (access rules) and the browser (filters, labels).
 // Gen 1 is the oldest. Someone with parents in the tree is one generation below the younger
 // parent; someone who married in takes their spouse's generation (or sits just above their
